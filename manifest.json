@@ -1,0 +1,41 @@
+{
+  "background_color": "#ffffff",
+  "description": "Browse 163 everyday essentials and our dedicated Rs. 10 Shop at Sarim General Store, Head Marala Road, Behlolpur. Add items to your cart and send your order directly on WhatsApp.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Sarim General Store",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Sarimstore",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://helpful-pudding-32826f.netlify.app/assets/logo.jpg",
+      "type": "image/jpeg",
+      "sizes": "1024x1024",
+      "isSquare": true,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": true,
+      "width": 1024,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://helpful-pudding-32826f.netlify.app/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "48x48",
+      "isSquare": true,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 48,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "/"
+}

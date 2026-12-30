@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarim General Store — Head Marala Road, Behlolpur | Rs. 10 Shop &amp; Essentials</title>
+  <meta name="description" content="Browse 163 everyday essentials and our dedicated Rs. 10 Shop at Sarim General Store, Head Marala Road, Behlolpur. Add items to your cart and send your order directly on WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Store Strip -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Head Marala Road, Behlolpur</span>
+      <a href="https://wa.me/923216029910" target="_blank" rel="noopener noreferrer" class="top-wa-link">
+        <svg class="icon-inline" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .12 5.36.12 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.49-8.42zM12.07 21.82h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.9 9.9 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.9a9.86 9.86 0 0 1 2.91 7.02c0 5.47-4.46 9.92-9.96 9.88zm5.44-7.43c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
+        WhatsApp: +92 321 602 9910
+      </a>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandHomeBtn">
+        <img src="assets/logo.jpg" alt="Sarim General Store Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Sarim General Store</span>
+          <span class="brand-sub">Head Marala Road, Behlolpur</span>
+        </div>
+      </a>
+
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="search" id="searchInput" class="search-input" placeholder="Search biscuits, chocolates, oil, soap, Rs. 10 items..." aria-label="Search products" />
+        <button type="button" id="clearSearchBtn" class="clear-search-btn" hidden aria-label="Clear search">&times;</button>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" id="jumpRs10Btn" class="rs10-nav-btn">
+          <span class="rs10-dot"></span> Rs. 10 Shop
+        </button>
+        <button type="button" id="openCartBtn" class="cart-btn" aria-label="Open Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-btn-label">Cart</span>
+          <span class="cart-count" id="headerCartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="badge-pill">Head Marala Road, Behlolpur</span>
+            <span class="badge-accent">Rs. 10 Shop Inside</span>
+          </div>
+          <h1>Everyday Essentials &amp; Quick WhatsApp Ordering</h1>
+          <p class="hero-desc">
+            Explore biscuits, cakes, chocolates, cold drinks, dairy, cooking oil, spices, personal care, and household items at <strong>Sarim General Store</strong>. Add items to your cart and send your list directly to our WhatsApp.
+          </p>
+          <div class="hero-cta-row">
+            <button type="button" id="heroRs10Btn" class="btn btn-accent">
+              Browse Rs. 10 Shop
+            </button>
+            <a href="#catalogSection" class="btn btn-primary-outline">
+              View All 163 Products
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <strong>163</strong>
+              <span>Store Items</span>
+            </div>
+            <div class="stat-box">
+              <strong>13</strong>
+              <span>Categories</span>
+            </div>
+            <div class="stat-box">
+              <strong>Rs. 10</strong>
+              <span>Budget Corner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-card">
+            <div class="showcase-top">
+              <img src="assets/logo.jpg" alt="Sarim General Store" class="showcase-logo" />
+              <div>
+                <div class="showcase-title">Rs. 10 Shop Highlights</div>
+                <div class="showcase-sub">Tap any photo to zoom &amp; read details</div>
+              </div>
+            </div>
+            <div class="showcase-mini-grid" id="heroMiniGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Category Filter & Sort Toolbar -->
+    <section class="controls-bar" id="catalogSection">
+      <div class="container">
+        <div class="controls-top-row">
+          <div class="active-summary" id="activeSummary">Showing all 163 products across 13 categories</div>
+          <div class="sort-wrap">
+            <label for="sortSelect" class="sort-label">Sort:</label>
+            <select id="sortSelect" class="sort-select" aria-label="Sort products">
+              <option value="featured">Store Order</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+        <div class="category-pills" id="categoryPills" role="tablist" aria-label="Product Categories"></div>
+      </div>
+    </section>
+
+    <!-- Catalog Container -->
+    <section class="catalog-area">
+      <div class="container" id="catalogContainer"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="Sarim General Store" class="footer-logo" />
+        <div>
+          <h3>Sarim General Store</h3>
+          <p>Head Marala Road, Behlolpur</p>
+          <p class="footer-note">Browse online, build your cart, and send your order straight to WhatsApp.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Categories</h4>
+        <div class="footer-cat-links" id="footerCatLinks"></div>
+      </div>
+      <div class="footer-contact">
+        <h4>Order via WhatsApp</h4>
+        <a href="https://wa.me/923216029910" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .12 5.36.12 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.49-8.42zM12.07 21.82h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.9 9.9 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.9a9.86 9.86 0 0 1 2.91 7.02c0 5.47-4.46 9.92-9.96 9.88zm5.44-7.43c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
+          +92 321 602 9910
+        </a>
+        <p class="footer-address">Visit us: Head Marala Road, Behlolpur</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; <span id="footerYear"></span> Sarim General Store. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Cart Bar -->
+  <div class="mobile-cart-bar" id="mobileCartBar" hidden>
+    <div class="mobile-cart-info">
+      <span id="mobileCartItems">0 items</span>
+      <strong id="mobileCartTotal">Rs. 0</strong>
+    </div>
+    <button type="button" id="mobileOpenCartBtn" class="btn btn-whatsapp btn-sm">
+      View Cart &amp; Order
+    </button>
+  </div>
+
+  <!-- Enlarged Product Detail Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop" hidden aria-hidden="true">
+    <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close product details">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-image-wrap">
+          <span class="rs10-ribbon" id="modalRs10Ribbon" hidden>Rs. 10 Shop</span>
+          <img id="modalImage" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <span class="modal-category" id="modalCategory"></span>
+          <h2 id="modalTitle"></h2>
+          <div class="modal-price" id="modalPrice"></div>
+          <p class="modal-desc" id="modalDesc"></p>
+
+          <div class="modal-variant-group" id="modalVariantGroup" hidden>
+            <label for="modalVariantSelect">Select Pack / Price:</label>
+            <select id="modalVariantSelect" class="variant-select"></select>
+          </div>
+
+          <div class="modal-actions">
+            <div class="qty-control" aria-label="Quantity">
+              <button type="button" id="modalQtyMinus" aria-label="Decrease quantity">&minus;</button>
+              <span id="modalQtyVal">1</span>
+              <button type="button" id="modalQtyPlus" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" id="modalAddBtn" class="btn btn-primary modal-add-btn">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartHeading" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <h2 id="cartHeading">Your Order Cart</h2>
+        <span class="cart-subtitle" id="cartHeaderSubtitle">0 items selected</span>
+      </div>
+      <button type="button" class="drawer-close" id="closeCartBtn" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cartItemsList"></div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-form">
+        <div class="form-row">
+          <label for="customerNameInput">Your Name (optional)</label>
+          <input type="text" id="customerNameInput" placeholder="e.g. Ali Raza" />
+        </div>
+        <div class="form-row">
+          <label for="orderNoteInput">Note for Store (optional)</label>
+          <input type="text" id="orderNoteInput" placeholder="e.g. Pack separately, coming at 5 PM" />
+        </div>
+      </div>
+
+      <div class="cart-summary-row">
+        <span>Total Amount</span>
+        <strong id="cartGrandTotal">Rs. 0</strong>
+      </div>
+
+      <div class="cart-cta-stack">
+        <button type="button" id="sendWhatsAppBtn" class="btn btn-whatsapp btn-block">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .12 5.36.12 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.49-8.42zM12.07 21.82h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.9 9.9 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.9a9.86 9.86 0 0 1 2.91 7.02c0 5.47-4.46 9.92-9.96 9.88zm5.44-7.43c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
+          Send Order on WhatsApp
+        </button>
+        <div class="cart-secondary-actions">
+          <button type="button" id="copyOrderBtn" class="btn btn-outline btn-sm">Copy Order Text</button>
+          <button type="button" id="clearCartBtn" class="btn btn-ghost btn-sm">Clear Cart</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
